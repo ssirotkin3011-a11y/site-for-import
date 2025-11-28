@@ -1,0 +1,11 @@
+# Игнорируем папку tmp
+tmp/
+
+# Игнорируем файлы, заканчивающиеся на _old и _backup
+*_old
+*_backup
+
+# Системные файлы Windows и macOS
+Thumbs.db
+.DS_Store
+
